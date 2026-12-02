@@ -1,0 +1,176 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f1e8;
+    color: #333;
+}
+
+header, footer {
+    background: #60452f;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+section {
+    margin-bottom: 35px;
+}
+
+h2 {
+    color: #60452f;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.menu-card {
+    background: white;
+    padding: 18px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.menu-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 10px #0002;
+}
+
+.menu-card h3 {
+    color: #60452f;
+    margin-top: 0;
+}
+
+.harga {
+    color: #8b5e34;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: #60452f;
+    color: white;
+}
+
+.form-box {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    max-width: 600px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbb;
+    border-radius: 5px;
+    font: inherit;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid #b58b65;
+    border-color: #60452f;
+}
+
+.error {
+    display: block;
+    color: #c62828;
+    min-height: 16px;
+    margin-top: 4px;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 18px;
+    border: 0;
+    border-radius: 5px;
+    background: #60452f;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+    background: #806044;
+}
+
+button:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+.strength-container {
+    height: 7px;
+    background: #e5e5e5;
+    border-radius: 5px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+.strength-bar {
+    width: 0;
+    height: 100%;
+    transition: width 0.2s;
+    background: #c62828;
+}
+
+#strengthText {
+    display: block;
+    margin-top: 5px;
+    color: #555;
+}
+
+.success-message {
+    color: #24743a;
+    font-weight: bold;
+}
+
+@media (max-width: 800px) {
+    .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 94%;
+    }
+}
